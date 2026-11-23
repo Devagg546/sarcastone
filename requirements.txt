@@ -1,0 +1,11 @@
+numpy
+pandas
+scipy
+scikit-learn
+librosa
+soundfile
+joblib
+vaderSentiment
+torch
+transformers
+pytest
