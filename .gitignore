@@ -6,3 +6,4 @@ __pycache__/
 .venv/
 *.dmg
 *.zip
+.DS_Store
