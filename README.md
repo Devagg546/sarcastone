@@ -1,6 +1,7 @@
 # SarcasTone: Multimodal Sarcasm Detection Using Text and Speech Prosody
 
-**Dev Aggarwal** (S24CSEU0832), B.Tech CSE, Bennett University
+**Team:** Dev Aggarwal (S24CSEU0832), Raunak Jha (S24CSEU1136), Avanish Rajauria (S24CSEU0116),
+Shivendra Singh (S24CSEU1129), Anirudh Singh (S24CSEU1152). B.Tech CSE, Bennett University.
 CSET346 Natural Language Processing, PID-02. Supervisor: Dr. Saurabh Kumar Srivastava
 
 | Deliverable | File |
